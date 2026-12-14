@@ -8,17 +8,17 @@ network infrastructure, and I'm LFCS certified.
 - **[TunlKit](https://tunlkit.com)**: a WireGuard-based tunneling platform
   for customers behind CGNAT. Spring Boot control plane, C++ node agent over
   gRPC with mutual TLS, and my own C++ libraries for WireGuard,
-  [nftables](https://github.com/<your-username>/nftpp) and Traefik
+  [nftables](https://github.com/harun047/nftpp) and Traefik
   configuration.
-- **[nftpp](https://github.com/<your-username>/nftpp)**: a modern C++ RAII
+- **[nftpp](https://github.com/harun047/nftpp)**: a modern C++ RAII
   wrapper around libnftnl for building nftables rulesets in code. Rule changes
   go through the nftnl batch API, so they apply atomically. It powers
   TunlKit's firewall and NAT rules. Work in progress: better batch error
   handling and docs are next.
 - **[Oversight](https://oversight.co.ke)**: billing and subscriber management
   for small ISPs in Kenya, with MikroTik, M-Pesa and Pesapal integration.
-- **Duty Allocator**: a C++17, Qt6 and SQLite desktop app that a school uses
-  for duty scheduling.
+- **[RotaEngine](https://rota.co.ke)**: a C++17, Qt6 and SQLite desktop app
+  that a school uses for duty scheduling.
 
 ## Tools I work with
 
