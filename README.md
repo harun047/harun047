@@ -15,7 +15,7 @@ network infrastructure, and I'm LFCS certified.
   go through the nftnl batch API, so they apply atomically. It powers
   TunlKit's firewall and NAT rules. Work in progress: better batch error
   handling and docs are next.
-- **[Oversight](https://oversight.co.ke)**: billing and subscriber management
+- **[SysWatch](https://syswatch.co.ke)**: billing and subscriber management
   for small ISPs in Kenya, with MikroTik, M-Pesa and Pesapal integration.
 - **[RotaEngine](https://rota.co.ke)**: a C++17, Qt6 and SQLite desktop app
   that a school uses for duty scheduling.
